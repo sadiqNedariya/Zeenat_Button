@@ -1,0 +1,543 @@
+
+.hero-section_p{
+    background: #0f1522;
+    padding: 100px 0 120px 0;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+.section-part {
+    margin: 0 auto 80px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.section-heading2 h2 {
+  font-family: 'Dancing Script', handwriting;
+    font-weight: 500;
+    font-size: 35px;
+    color: #d6b46d !important;
+    text-align: center;
+}
+
+.section-heading3{
+    width: 100%;
+}
+
+.section-heading3 h3 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.05;
+    width: 75%;
+    color: #ffffff;
+    margin-left: 115px;
+    /* text-wrap: balance; */
+}
+
+.section-inner-line-space {
+    width: 52%;
+    max-width: 900px;
+    height: 1.8px;
+    background: #3f3f3f;
+    margin: 34px auto 0 auto;
+}
+
+.section-content {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 10px 20px 0 20px;
+}
+
+.section-content>div {
+    width: 360px;
+    min-width: 260px;
+    background: rgba(255, 255, 255, 0.04);
+    padding: 30px 26px;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: transform .28s ease, background .28s ease;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2) inset;
+}
+
+.section-content>div:hover {
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.section-content svg {
+    width: 48px;
+    height: 50px;
+    color: #d6b46d ;
+}
+
+.section-content p {
+    margin: 0;
+    text-align: left;
+    font-size: 17px;
+    line-height: 26px;
+    color: #ffffff;
+}
+
+.section-content a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.section-content a:hover {
+    color: #e8c48f;
+}
+
+.content-1 p,
+.content-2 p,
+.content-3 p {
+    word-break: break-word;
+}
+
+/* Form section styles to match the provided screenshot */
+:root{
+  --cream: #fbf6ef;
+  --gold: #caa35a;         /* heading gold */
+  --muted-text: #5a6b6a;   /* paragraph color */
+  --card-bg: #ffffff;
+  --input-bg: #f0f1f2;
+  --dark-btn: #0f1724;
+  --card-shadow: 0 30px 60px rgba(15,23,36,0.06);
+  --card-inner-shadow: 0 6px 18px rgba(11,18,48,0.04);
+  --radius-lg: 22px;
+}
+
+/* container */
+.form-section{
+  background: var(--cream);
+  padding: 70px 20px 110px;
+  box-sizing: border-box;
+  font-family: "Inter", "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* layout: two columns (left text, right form card) */
+.form-content{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 520px; /* adjust right column width as needed */
+  gap: 48px;
+  align-items: start;
+  padding: 0 20px;
+}
+
+/* small italic pre-heading */
+.form-content > p:first-child{
+  margin: 0 0 8px 0;
+  font-family: "Playfair Display", "Georgia", serif;
+  font-style: italic;
+  color: #2b2b2b;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* big gold H1 */
+.form-content h1{
+  margin: 0 0 20px 0;
+  font-size: 64px;
+  line-height: 0.95;
+  color: var(--gold);
+  font-family: "Playfair Display", "Georgia", serif;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+/* paragraphs */
+.form-content p{
+  color: var(--muted-text);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 16px 0;
+  max-width: 560px;
+}
+
+/* social icons row (left) */
+.add-icon{
+  margin-top: 22px;
+}
+.add-icon ul{
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0 0;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.add-icon ul li img{
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-block;
+  object-fit: cover;
+  box-shadow: var(--card-inner-shadow);
+  border: 2px solid rgba(255,255,255,0.06);
+}
+
+/* ---------- FORM CARD (right) ---------- */
+.form-part{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* form card */
+.form-part form{
+  width: 100%;
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 28px 28px 34px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(15,23,36,0.03);
+  box-sizing: border-box;
+  position: relative;
+  overflow: visible;
+}
+
+/* input / textarea styles */
+.form-part input[type="text"],
+.form-part input[type="tel"],
+.form-part input[type="email"],
+.form-part textarea{
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(11,18,48,0.04);
+  background: var(--input-bg);
+  font-size: 14px;
+  color: #2b2b2b;
+  box-sizing: border-box;
+  outline: none;
+  resize: vertical;
+}
+
+/* make inputs look pill-like in screenshot */
+.form-part input[type="text"],
+.form-part input[type="tel"],
+.form-part input[type="email"]{
+  height: 56px;
+}
+
+/* textarea larger */
+.form-part textarea{
+  min-height: 140px;
+  padding-top: 14px;
+}
+
+/* subtle focus */
+.form-part input:focus,
+.form-part textarea:focus{
+  box-shadow: 0 6px 18px rgba(10,20,30,0.06);
+  border-color: rgba(15,23,36,0.12);
+}
+
+/* submit button positioned bottom-right */
+.form-part button{
+  position: absolute;
+  right: 26px;
+  bottom: 26px;
+  background: var(--dark-btn);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(15,23,36,0.18);
+}
+
+/* ensure button does not overlap on very small screens */
+@media (max-width: 980px){
+  .form-content{
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .form-part{
+    order: 2;
+    margin-top: 10px;
+  }
+  .form-content h1{
+    font-size: 42px;
+  }
+  .form-part form{
+    padding-bottom: 80px; /* space for button */
+  }
+  .form-part button{
+    position: static;
+    display: inline-block;
+    float: right;
+    margin-top: 12px;
+  }
+}
+
+/* very small screens */
+@media (max-width: 520px){
+  .form-content h1{
+    font-size: 32px;
+  }
+  .form-content p{
+    font-size: 14px;
+  }
+  .add-icon ul li img{
+    width: 38px;
+    height: 38px;
+  }
+}
+
+
+
+@media (max-width: 1024px) {
+    .section-heading3 h3 {
+        font-size: 40px;
+        padding: 0 20px;
+    }
+
+    .section-content>div {
+        width: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0 80px 0;
+    }
+
+    .section-heading2 h2 {
+        font-size: 30px;
+    }
+
+    .section-heading3 h3 {
+        font-size: 26px;
+        line-height: 1.25;
+    }
+
+    .section-inner-line-space {
+        width: 80%;
+        margin-top: 24px;
+    }
+
+    .section-content {
+        flex-direction: column;
+        gap: 18px;
+        align-items: center;
+    }
+
+    .section-content>div {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .section-content img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .section-content p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+
+@media (max-width: 420px) {
+    .section-heading3 h3 {
+        font-size: 22px;
+    }
+
+    .section-heading2 h2 {
+        font-size: 24px;
+    }
+
+    .section-content p {
+        font-size: 15px;
+    }
+}
+
+
+
+/* Contact.css - styles to match the screenshot */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap');
+
+:root{
+  --bg:#fbf7ef; /* soft cream */
+  --accent:#cfaa59; /* gold used in title */
+  --muted:#7b9aa0; /* text muted teal */
+  --card:#ffffff;
+  --input-bg:#f3f3f3;
+  --shadow: 0 40px 80px rgba(35,35,35,0.06), 0 12px 30px rgba(100,100,80,0.04);
+  --soft-shadow: 0 40px 50px rgba(200,180,150,0.08);
+  --btn-bg:#11121a;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#0b1b1b;
+}
+
+/* page container */
+.contact-page{
+  padding:72px 40px;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* layout grid */
+.container{
+  width:1200px;
+  max-width:95%;
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+
+/* LEFT */
+.contact-left{
+  flex:1;
+  max-width:640px;
+  padding-top:20px;
+}
+
+.pretitle{
+  font-family: 'Playfair Display', serif;
+  font-style:italic;
+  font-size:32px;
+  margin:0 0 6px 0;
+  color:#111;
+}
+
+.title{
+  font-family: 'Playfair Display', serif;
+  font-weight:900;
+  font-size:64px;
+  margin:0 0 22px 0;
+  color:var(--accent);
+  letter-spacing:0.5px;
+  line-height:0.95;
+}
+
+/* description paragraphs */
+.desc p{
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.9;
+  margin:14px 0;
+  max-width:520px;
+}
+
+/* socials */
+.socials{
+  margin-top:28px;
+  display:flex;
+  gap:18px;
+}
+.social-btn{
+  width:44px;
+  height:44px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  text-decoration:none;
+  box-shadow:0 6px 18px rgba(10,10,10,0.06);
+}
+.social-btn svg{display:block}
+
+/* specific colours for circles */
+.social-btn.fb{ background:#35509a; color: white;}
+.social-btn.wa{ background:#22c55e; color: white;}
+
+/* RIGHT - form card */
+.contact-right{
+  width:520px;
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-end;
+}
+
+/* card look: big rounded, subtle inset padding, big soft shadow */
+.form-card{
+  width:100%;
+  background:var(--card);
+  border-radius:22px;
+  padding:36px;
+  box-shadow:
+    0 40px 60px rgba(11,15,10,0.06),
+    0 18px 40px rgba(200,180,150,0.06),
+    0 0 0 8px rgba(255,255,250,0.85) inset;
+  position:relative;
+}
+
+/* inputs */
+.contact-form .input,
+.contact-form .textarea{
+  width:100%;
+  border:0;
+  background:var(--input-bg);
+  padding:18px 20px;
+  margin-bottom:18px;
+  border-radius:12px;
+  font-size:15px;
+  outline:none;
+  resize:vertical;
+  color:#222;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* textarea slightly taller */
+.contact-form .textarea{
+  min-height:140px;
+  padding-top:18px;
+}
+
+/* submit button in bottom-right */
+.form-footer{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  margin-top:8px;
+}
+
+.submit-btn{
+  background:var(--btn-bg);
+  color:#fff;
+  padding:14px 22px;
+  border-radius:8px;
+  border:0;
+  cursor:pointer;
+  font-weight:500;
+  box-shadow: 0 8px 20px rgba(17,18,26,0.12);
+}
+
+/* small screens responsiveness */
+@media (max-width:1000px){
+  .container{flex-direction:column; gap:24px; align-items:stretch}
+  .contact-right{width:100%}
+  .title{font-size:48px}
+  .pretile{font-size:26px}
+  .form-card{padding:26px}
+}
+
+@media (max-width:560px){
+  .contact-page{padding:36px 18px}
+  .title{font-size:36px}
+  .desc p{font-size:15px}
+  .submit-btn{padding:12px 18px}
+}

@@ -1,0 +1,73 @@
+/* Top Bar */
+.top-bar {
+  background: #d6b46d;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 16px;
+  font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+}
+
+.top-bar .top p {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Header Section */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 40px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+header img {
+  height: 80px;
+  width: 80px;
+  border: none;
+  margin-left: 90px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111827;
+  font-size: 17px;
+  font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+  transition: 0.3s;
+}
+nav a span{
+  color: #d6b46d;
+}
+
+nav a.active,
+nav a:hover {
+  color: #58544c;
+}
+
+/* Catalog Button */
+.catalog-btn {
+  background-color: #111827;
+  border: none;
+  color: white;
+  padding: 15px 35px;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-right: 130px;
+  font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+  transition: 0.3s;
+}
+
+.catalog-btn:hover {
+  background: #111827;
+}

@@ -1,0 +1,780 @@
+/* Reset small defaults */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: #fff;
+}
+
+/* Container */
+.about-section_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 32px;
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #222831;
+}
+
+/* Left column */
+.left-section {
+    display: block;
+    min-width: 320px;
+}
+
+/* Heading area */
+.header-section h1 {
+    font-size: 49px;
+    line-height: 62px;
+    color: #0f1724;
+    /* deep navy/black */
+    margin-bottom: 22px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    font-family: 'DM Serif Display', Georgia, "Times New Roman", serif;
+    /* optional */
+}
+
+/* Paragraphs - lighter color and readable width */
+.header-section p {
+    color: #58544c;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    max-width: 500px;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+}
+
+/* span inside paragraph (if you want slightly different weight) */
+.header-section p span {
+    color: #58544c;
+}
+
+/* Ratings / stats row */
+.rating-section {
+    display: flex;
+    gap: 40px;
+    margin-top: 36px;
+    align-items: flex-start;
+    border-top: 1px solid rgba(0, 0, 0, 0.03);
+    padding-top: 28px;
+}
+
+/* each rating card */
+.rating-section>div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 120px;
+}
+
+/* big number */
+.rating-section p {
+    margin: 0 0 8px 0;
+    font-size: 44px;
+    font-weight: 800;
+    color: #d3ad5a;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    /* gold-like color */
+    letter-spacing: -1px;
+}
+
+/* small label */
+.rating-section h5 {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    text-align: center;
+    letter-spacing: 1px;
+    color: #4b5563;
+    margin-top: 14px;
+}
+
+/* Right column */
+.about-section_1 .right-section {
+    flex: 0 0 40%;
+    display: flex;
+    justify-content: center;
+    min-width: 320px;
+}
+
+/* Image container to create rounded corners and overflow hidden */
+.image-section {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(12, 20, 25, 0.08);
+    background: #fff;
+    position: relative;
+}
+
+/* The img itself */
+.image-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transform: translateZ(0);
+}
+
+/* Optional: small inner padding for the image if you want white border */
+.image-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 28px;
+    pointer-events: none;
+}
+
+/* Responsive: stack columns on small screens */
+@media (max-width: 880px) {
+    .about-section_1 {
+        flex-direction: column;
+        gap: 24px;
+        padding: 0 20px;
+    }
+
+    .about-section_1 .left-section,
+    .about-section_1 .right-section {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .header-section h1 {
+        font-size: 36px;
+    }
+
+    .rating-section {
+        gap: 24px;
+        flex-wrap: wrap;
+    }
+
+    .image-section {
+        max-width: 100%;
+        border-radius: 18px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 420px) {
+    .header-section h1 {
+        font-size: 28px;
+    }
+
+    .header-section p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .rating-section p {
+        font-size: 36px;
+    }
+}
+
+
+:root {
+    --heading-color: #ffffff;
+    --text-color: #6b6b6b;
+    --divider: rgba(255, 255, 255, 0.25);
+    --max-width: 1180px;
+}
+
+/* reset for this section */
+.about_section_2 {
+    background: #d6b06a;
+    box-sizing: border-box;
+    padding: 0px 20px;
+    font-family: "Poppins", sans-serif;
+    color: var(--text-color);
+}
+
+.about_section_2 .highlight {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 10px 30px;
+}
+
+/* divider line in center */
+.about_section_2 .highlight::after {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 230px;
+    /* height of the vertical line */
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    background: var(--divider);
+    border-radius: 1px;
+}
+
+/* left & right columns */
+.about_section_2 .mission-left,
+.about_section_2 .vision-right {
+    width: 48%;
+    padding: 10px 40px;
+    box-sizing: border-box;
+}
+
+/* Heading style (big serif like image) */
+.about_section_2 h1 {
+    margin: 20px 0 15px 0;
+    font-family: 'DM Serif Display', Georgia, "Times New Roman", serif;
+    color: var(--heading-color);
+    letter-spacing: -1px;
+    font-size: 52px;
+    line-height: 62px;
+}
+
+/* paragraph body */
+.about_section_2 p {
+    font-size: 16px;
+    line-height: 28px;
+    color: var(--text-color);
+    letter-spacing: 0.3px;
+    width: 100%;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+}
+
+/* bold inside paragraph */
+.about_section_2 p strong {
+    color: #2f2f2f;
+    font-weight: 600;
+}
+
+/* make sure divider doesn't cover text on small widths */
+@media (max-width: 1100px) {
+    .about_section_2 .highlight::after {
+        height: 180px;
+    }
+
+    .about_section_2 h1 {
+        font-size: 56px;
+    }
+}
+
+/* stack columns on small screens and move divider to horizontal */
+@media (max-width: 780px) {
+    .about_section_2 .highlight {
+        flex-direction: column;
+        gap: 28px;
+        padding: 36px 18px;
+    }
+
+    .about_section_2 .mission-left,
+    .about_section_2 .vision-right {
+        width: 100%;
+        padding: 0 6px;
+    }
+
+    .about_section_2 .highlight::after {
+        /* horizontal subtle line between sections */
+        width: calc(100% - 40px);
+        height: 1px;
+        left: 50%;
+        top: auto;
+        bottom: 12px;
+        transform: translateX(-50%);
+        background: var(--divider);
+    }
+
+    .about_section_2 h1 {
+        font-size: 42px;
+        text-align: left;
+    }
+
+    .about_section_2 p {
+        font-size: 16px;
+        max-width: 100%;
+    }
+}
+
+
+/* Fonts (add in <head>):
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+*/
+
+.about_section_3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    box-sizing: border-box;
+    background: #ffffff;
+    color: #333;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* left image column */
+.quality-section {
+    flex: 0 0 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 45px;
+}
+
+.left-img-section {
+    width: 100%;
+    max-width: 490px;
+    /* control size of framed image */
+    background: #f6eedd;
+    /* beige frame background */
+    border-radius: 24px;
+    padding: 28px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(15, 20, 30, 0.06);
+    border: 6px solid rgba(255, 255, 255, 0.6);
+    /* subtle white inner border */
+}
+
+/* ensure image fits and keeps original aspect */
+.left-img-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    /* inner white paper corners */
+    object-fit: contain;
+    background: #fff;
+    box-sizing: border-box;
+    padding: 8px;
+    /* inner white margin like in design */
+}
+
+/* right content column */
+.trust-section {
+    flex: 1 1 55%;
+    display: flex;
+    align-items: center;
+}
+
+.right-content-section {
+    width: 100%;
+    max-width: 820px;
+    margin-right: 45px;
+}
+
+/* Large serif heading */
+.right-content-section h1 {
+    font-family: 'DM Serif Display', Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 62px;
+    margin: 0 0 18px 0;
+    color: #0e1720;
+    /* very dark navy */
+    letter-spacing: -0.5px;
+}
+
+/* gold small divider like image */
+.inner-line {
+    width: 55px;
+    height: 5px;
+    background: #d5aa56;
+    /* warm gold */
+    margin: 22px 0;
+}
+
+/* body paragraphs */
+.right-content-section p {
+    color: #666b70;
+    font-size: 16px;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    line-height: 1.9;
+    margin: 12px 0;
+    font-weight: 400;
+}
+
+/* emphasize span text block */
+.right-content-section p span {
+    display: block;
+}
+
+/* info (bullet list) styling */
+.info-section {
+    margin-top: 18px;
+}
+
+.info-section ul {
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    margin-top: 50px;
+}
+
+.info-section ul li {
+    margin: 12px 0;
+    font-size: 16px;
+    color: #3b3f45;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    line-height: 1.5;
+}
+
+/* Bold label inside list item */
+.info-section ul li strong {
+    font-weight: 700;
+    color: #0e1720;
+    margin-right: 6px;
+}
+
+/* make address line a little indented and softer */
+.info-section ul li+li {
+    margin-left: 6px;
+}
+
+/* small adjustments to mimic spacing in image */
+.info-section ul li:last-child {
+    margin-bottom: 2px;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 960px) {
+    .about_section_3 {
+        padding: 36px 24px;
+        gap: 32px;
+    }
+
+    .about_section_3 {
+        flex-direction: column;
+    }
+
+    .quality-section,
+    .trust-section {
+        flex: none;
+        width: 100%;
+    }
+
+    .left-img-section {
+        max-width: 720px;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .right-content-section h1 {
+        font-size: 34px;
+        margin-top: 12px;
+    }
+
+    .inner-line {
+        margin-bottom: 14px;
+    }
+
+    .right-content-section p,
+    .info-section ul li {
+        font-size: 15px;
+    }
+}
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+/* Basic Reset and Font Imports */
+
+/* -------------------- Main Section Styling -------------------- */
+.about_section_4 {
+    padding: 80px 0;
+    /* Top and bottom padding */
+    background-color: #fffbf3;
+    /* Very light beige/off-white background */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* -------------------- Header Section Styling -------------------- */
+.accessories-section {
+    text-align: center;
+    max-width: 1300px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+.accessories-section h3 {
+    font-family: 'DM Serif Display', Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    font-weight: 500;
+    color: #212121;
+    margin-bottom: 19px;
+    text-align: center;
+}
+
+.accessories-section p {
+    font-size: 16px;
+    color: #6a6a6a;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    line-height: 1.6;
+}
+
+.accessories-section strong {
+    font-weight: 600;
+}
+
+/* -------------------- Card Section Styling -------------------- */
+.card-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1181px;
+    height: 330px;
+    margin: 0 auto;
+    padding: 0 20px;
+    overflow-x: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.card-section::-webkit-scrollbar {
+    display: none;
+}
+
+
+.card-section>div {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    max-width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Optional: Hover effect for interaction */
+
+
+/* -------------------- Icon Styling -------------------- */
+.card-section .icon {
+    width: 70px;
+    /* Size of the icon container */
+    height: 70px;
+    background-color: #f7edd8;
+    /* Light beige/tan background for the circle */
+    border-radius: 50%;
+    /* Makes it a circle */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px auto;
+    /* Center and space below icon */
+}
+
+
+.card-section .icon>* {
+    color: #d6b46d;
+    width: 40px;
+    height: 40px;
+}
+
+/* -------------------- Card Content Styling -------------------- */
+.card-section h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #212121;
+    margin-bottom: 15px;
+}
+
+.card-section h4 span {
+    display: block;
+}
+
+.card-section p {
+    font-size: 16px;
+    color: #6a6a6a;
+    font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+    line-height: 1.9;
+}
+
+
+/* -------------------- Responsive Design (Optional but Recommended) -------------------- */
+@media (max-width: 1100px) {
+
+    /* Allow cards to wrap on smaller screens */
+    .card-section {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card-section>div {
+        flex: 1 1 calc(50% - 30px);
+        /* Two cards per row on mid-size screens */
+        max-width: calc(50% - 30px);
+    }
+}
+
+@media (max-width: 650px) {
+    .accessories-section h3 {
+        font-size: 36px;
+    }
+
+    .card-section {
+        flex-direction: column;
+        /* Stack cards vertically on small screens */
+        gap: 15px;
+    }
+
+    .card-section>div {
+        max-width: 100%;
+        min-width: 100%;
+    }
+}
+
+
+
+/* Hero wrapper */
+.about-section_5 {
+  padding: 100px 20px;
+  box-sizing: border-box;
+  background-color: #fffbf3;
+}
+
+/* Central content area */
+.style-section-part {
+  max-width: 1200px;         /* width of the framed content */
+  margin: 0 auto;
+  position: relative;        /* for absolute positioned dividers */
+  text-align: center;
+  padding: 50px 40px;       /* spacing inside the framed area */
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+/* Top / bottom divider images (decorative) */
+.style-section-part img:first-of-type,
+.style-section-part img:last-of-type {
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Top divider */
+.style-section-part img:first-of-type {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -58%); /* pull it upward to achieve the floating divider look */
+  width: 100%;
+  max-width: 1400px;
+  height: auto;
+  z-index: 0;
+  opacity: 1;
+  border: none;
+}
+
+/* Bottom divider */
+.style-section-part img:last-of-type {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 58%); /* push it downward */
+  width: 100%;
+  max-width: 1400px;
+  height: auto;
+  z-index: 0;
+  opacity: 1;
+  border: none;
+}
+
+/* Make sure text stays above the divider */
+.style-section-part > h3,
+.style-section-part > p,
+.style-section-part > a {
+  position: relative;
+  z-index: 2;
+}
+
+/* Heading style (serif, large, centred) */
+.style-section-part h3 {
+ font-family: 'DM Serif Display', Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 54px;
+  margin: 0 0 24px;
+  color: #081223; /* deep navy/near-black */
+  line-height: 62px;
+}
+
+/* Paragraph style */
+.style-section-part p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 auto;
+  max-width: 920px;
+  color: #7b6f63; /* muted warm grey */
+  font-weight: 300;
+  margin-bottom: 36px;
+      font-family: 'Montserrat', Helvetica, Arial, Lucida, sans-serif;
+  padding: 0 10px;
+}
+
+/* Button (link) */
+.style-section-part a {
+  display: inline-block;
+  background: #0b1720; /* dark navy */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 34px;
+  border-radius: 5px;
+  font-weight: 500;
+  box-shadow: 0 6px 18px rgba(11,23,32,0.12);
+  transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+}
+
+
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .style-section {
+    padding: 100px 28px;
+  }
+  .style-section h3 {
+    font-size: 48px;
+  }
+  .style-section img:first-of-type,
+  .style-section img:last-of-type {
+    width: 95%;
+    transform: translate(-50%, -48%);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section_8 { padding: 60px 12px; }
+  .style-section {
+    padding: 70px 18px;
+  }
+  .style-section h3 {
+    font-size: 32px;
+    line-height: 1.05;
+    margin-bottom: 16px;
+  }
+  .style-section p {
+    font-size: 15px;
+    max-width: 520px;
+    margin-bottom: 18px;
+  }
+  .style-section img:first-of-type,
+  .style-section img:last-of-type {
+    display: none; /* hide decorative dividers on small screens for clarity */
+  }
+  .style-section a {
+    padding: 12px 26px;
+    border-radius: 6px;
+  }
+}
